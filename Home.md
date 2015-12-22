@@ -28,6 +28,6 @@
   * Выполнить `$ vagrant up `
   * Подождать пока скрипт скачает и распакует образы, а затем установит виртуальные машины
   * Клиент и сервер должны на данной этапе работать. Используем логин vagrant и пароль vagrant.
-  * Выполним команды для того, чтобы смонтировать папку
-`  $ sudo rbd map foo --pool rbd --name client.admin -c /etc/ceph/ceph.conf`
+  * Выполним команды для того, чтобы смонтировать папку<BR>
+  `$ sudo rbd map foo --pool rbd --name client.admin -c /etc/ceph/ceph.conf`<BR>
   `$ sudo mount -t xfs /dev/rbd0 ceph_drive/`
